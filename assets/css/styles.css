@@ -1,0 +1,257 @@
+/* ------------------------------
+     GLOBAL SETTINGS
+------------------------------ */
+
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: #0a0f24; /* Deep Navy */
+    color: #e6e9ff;
+    overflow-x: hidden;
+}
+
+h1, h2, h3 {
+    margin: 0;
+}
+
+.section {
+    padding: 80px 12%;
+}
+
+.section-title {
+    background: linear-gradient(90deg, #33aaff, #00ccff);
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+.section-subtitle {
+    color: #8fb4ff;
+    margin-top: 40px;
+}
+
+/* ------------------------------
+     NAVBAR
+------------------------------ */
+
+.navbar {
+    position: sticky;
+    top: 0;
+    z-index: 900;
+    background: rgba(10, 15, 36, 0.85);
+    backdrop-filter: blur(8px);
+    padding: 18px 12%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: 0.3s;
+}
+
+.navbar.shrink {
+    padding: 10px 12%;
+    background: rgba(10, 15, 36, 0.95);
+}
+
+.logo {
+    font-size: 26px;
+    font-weight: 700;
+    color: #33aaff;
+}
+
+.nav-links li {
+    display: inline;
+    margin-left: 26px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    font-size: 16px;
+    color: #e6e9ff;
+    transition: 0.3s ease;
+}
+
+.nav-links a:hover,
+.nav-links .active {
+    color: #33aaff;
+}
+
+/* ------------------------------
+     HERO BANNER (WIDE)
+------------------------------ */
+
+.hero-banner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 110px 12%;
+    background: linear-gradient(180deg, #0a0f24, #0d1433);
+    background-attachment: fixed; /* Parallax effect */
+}
+
+.hero-text {
+    flex: 1;
+    padding-right: 40px;
+}
+
+.hero-text h1 {
+    font-size: 48px;
+    margin-bottom: 10px;
+}
+
+.hero-text h1 .neon {
+    color: #33aaff;
+}
+
+.hero-text h2 {
+    font-size: 22px;
+    color: #8fb4ff;
+    margin-bottom: 18px;
+}
+
+.hero-desc {
+    font-size: 18px;
+    line-height: 1.6;
+    margin-bottom: 35px;
+    color: #c7d2ff;
+}
+
+/* Buttons */
+.btn {
+    padding: 12px 28px;
+    border-radius: 6px;
+    font-weight: 600;
+    text-decoration: none;
+    display: inline-block;
+    margin-right: 12px;
+    transition: 0.3s ease;
+}
+
+.btn-primary {
+    background: #0077ff;
+    color: white;
+    box-shadow: 0 0 12px rgba(0, 119, 255, 0.4);
+}
+
+.btn-primary:hover {
+    box-shadow: 0 0 18px rgba(0, 150, 255, 0.7);
+    transform: translateY(-3px);
+}
+
+.btn-outline {
+    border: 2px solid #33aaff;
+    color: #33aaff;
+}
+
+.btn-outline:hover {
+    background: #1c254a;
+    box-shadow: 0 0 16px rgba(51, 170, 255, 0.6);
+}
+
+/* ------------------------------
+     HERO IMAGE + NEON CIRCLE
+------------------------------ */
+
+.hero-image-container {
+    position: relative;
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.neon-circle {
+    width: 260px;
+    height: 260px;
+    border-radius: 50%;
+    padding: 10px;
+    background: radial-gradient(circle, rgba(51,170,255,0.4), rgba(51,170,255,0.1), transparent);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero-image {
+    width: 240px;
+    height: 240px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #33aaff;
+}
+
+/* ROBOTICS GEOMETRIC LINES */
+.geo-lines {
+    position: absolute;
+    width: 340px;
+    height: 340px;
+    border: 1px solid rgba(51,170,255,0.25);
+    border-radius: 50%;
+    top: -20px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+/* ------------------------------
+     CARDS (EXPERIENCE & PROJECTS)
+------------------------------ */
+
+.card {
+    background: rgba(255,255,255,0.03);
+    border: 1px solid rgba(51,170,255,0.15);
+    padding: 22px 28px;
+    margin: 18px 0;
+    border-radius: 10px;
+    backdrop-filter: blur(4px);
+}
+
+.hover-card {
+    transition: 0.35s ease;
+}
+
+.hover-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 0 18px rgba(0, 119, 255, 0.25);
+}
+
+/* ------------------------------
+     PUBLICATIONS LIST
+------------------------------ */
+
+.pub-list li {
+    margin-bottom: 15px;
+    font-size: 18px;
+    line-height: 1.5;
+}
+
+/* ------------------------------
+     FADE-IN EFFECT
+------------------------------ */
+
+.fade-in {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: 1s ease;
+}
+
+.fade-in.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* ------------------------------
+     RESPONSIVE
+------------------------------ */
+
+@media (max-width: 900px) {
+    .hero-banner {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero-text {
+        padding-right: 0;
+    }
+
+    .hero-image-container {
+        margin-top: 40px;
+    }
+}
+
