@@ -4,47 +4,155 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Ashwin Prem | Robotics Engineer</title>
+
+    <!-- CSS -->
     <link rel="stylesheet" href="assets/css/styles.css">
+
+    <!-- Smooth scrolling -->
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
 </head>
 
 <body>
 
+<!-- ================= NAVBAR ================= -->
 <header class="navbar">
     <div class="logo">Ashwin Prem</div>
     <ul class="nav-links">
-        <li><a class="active" href="index.html">Home</a></li>
-        <li><a href="about.html">About</a></li>
-        <li><a href="projects.html">Projects</a></li>
-        <li><a href="publications.html">Publications</a></li>
-        <li><a href="contact.html">Contact</a></li>
+        <li><a href="#home" class="active">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#publications">Publications</a></li>
+        <li><a href="#contact">Contact</a></li>
     </ul>
 </header>
 
-<section class="hero-banner fade-in">
+<!-- ================= HERO / HOME ================= -->
+<section id="home" class="hero-banner fade-in">
     <div class="hero-text">
         <h1>Hi, I'm <span class="neon">Ashwin Prem</span></h1>
         <h2>Robotics • Embedded Systems • Autonomous Navigation</h2>
 
         <p class="hero-desc">
-            I build robots that can sense, plan, and act — combining navigation, perception, and embedded intelligence.
+            I build robots that can sense, plan, and act — combining perception,
+            navigation, and embedded intelligence to solve real-world problems.
         </p>
 
         <div class="hero-buttons">
-            <a href="about.html" class="btn btn-primary">About Me</a>
+            <a href="#about" class="btn btn-primary">Explore My Work</a>
             <a href="Ashwin_Prem_Resume.pdf" class="btn btn-outline">Download Resume</a>
         </div>
     </div>
 
     <div class="hero-image-container">
         <div class="neon-circle">
-            <img src="assets/images/profile.jpg" class="hero-image" alt="Profile">
+            <img src="assets/images/profile.jpg" class="hero-image" alt="Ashwin Prem">
         </div>
-
         <div class="geo-lines"></div>
     </div>
 </section>
 
+<!-- ================= ABOUT ================= -->
+<section id="about" class="section fade-in">
+    <h1 class="section-title">About Me</h1>
+
+    <p>
+        I’m Ashwin Prem, a final-year B.Tech ECE student at NIT Warangal with a deep
+        interest in robotics and embedded systems. I enjoy building robots that can
+        move, see, and interact with the world — from autonomous navigation to
+        manipulation and perception.
+    </p>
+
+    <p>
+        I work on systems that can sense, plan, and act — developing navigation and
+        perception stacks, validating them in simulation, and deploying them on
+        embedded hardware.
+    </p>
+
+    <h2 class="section-subtitle">Experience</h2>
+
+    <div class="card">
+        <h3>Robotics Intern — WCB Robotics</h3>
+        <p>• Sensor fusion using IMU, Barometer, and IR sensors</p>
+        <p>• SLAM and localization improvements (25% error reduction)</p>
+        <p>• Motion planning debugging improving stability by 40%</p>
+    </div>
+
+    <div class="card">
+        <h3>Research Intern — IIT Kanpur</h3>
+        <p>• Vision and voice-enabled smart surgical assistant gripper</p>
+        <p>• ESP32-CAM based embedded control and servo actuation</p>
+        <p>• Patent published for the developed system</p>
+    </div>
+</section>
+
+<!-- ================= PROJECTS ================= -->
+<section id="projects" class="section fade-in">
+    <h1 class="section-title">Projects</h1>
+
+    <div class="card hover-card">
+        <h2>Decentralized Dual-Arm Manipulation</h2>
+        <p>
+            ROS2-based dual-arm system using UR5e and Franka Panda with
+            vision-only feedback. Achieved &lt; ±40px tracking error with
+            20Hz joint-space servoing.
+        </p>
+    </div>
+
+    <div class="card hover-card">
+        <h2>PACE — Personal Autonomous Companion for Elderly Care</h2>
+        <p>
+            Autonomous mobile robot using ROS2, SLAMtoolbox, Nav2 and LiDAR,
+            achieving &gt;90% navigation accuracy and emergency response
+            under 15 seconds.
+        </p>
+    </div>
+
+    <div class="card hover-card">
+        <h2>E-Yantra Warehouse Drone</h2>
+        <p>
+            Simulated autonomous quadcopter using ROS2, Gazebo, Nav2 and OpenCV,
+            achieving stable hover (±0.4m) and 25% faster task execution.
+        </p>
+    </div>
+</section>
+
+<!-- ================= PUBLICATIONS ================= -->
+<section id="publications" class="section fade-in">
+    <h1 class="section-title">Publications & Patents</h1>
+
+    <ul class="pub-list">
+        <li>
+            <strong>Smart Surgical Assistant Gripper</strong> —
+            Patent Published (2024)
+        </li>
+        <li>
+            <strong>Integrated Wearable Smart Band and AMR for Elderly Care</strong> —
+            IEEE Conference, 2025
+        </li>
+        <li>
+            <strong>Smart Autonomous Wireless Gripper for Human-Robot Collaboration</strong> —
+            CIRP Design Conference, 2025
+        </li>
+    </ul>
+</section>
+
+<!-- ================= CONTACT ================= -->
+<section id="contact" class="section fade-in">
+    <h1 class="section-title">Contact</h1>
+
+    <p>Email: your.email@example.com</p>
+    <p>Phone: +91-XXXXXXXXXX</p>
+    <p>LinkedIn: linkedin.com/in/yourprofile</p>
+    <p>GitHub: github.com/Ashwin001-fr</p>
+    <p>Google Scholar: scholar_link_here</p>
+</section>
+
+<!-- ================= JS ================= -->
 <script src="assets/js/script.js"></script>
+
 </body>
 </html>
-
